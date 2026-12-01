@@ -1,0 +1,4 @@
+source/sortie/
+source/moteur-voix/
+__pycache__/
+*.wav

@@ -1,0 +1,252 @@
+[
+{
+"lv": 1,
+"q": "Do you prefer to work alone or as part of a team? Give reasons and examples to support your opinion.",
+"model": "Personally, I prefer to work as part of a team, and I have two main reasons. First, a team has more ideas than one person. When I have a problem, my coworkers often see a solution that I did not think of. Second, working with other people is more enjoyable. The day goes faster when you can talk, share the work, and help each other. For example, last year my team had to prepare a big event in only two weeks. Alone, I could never have finished on time, but together we divided the tasks and it was a success. Of course, I sometimes need quiet time to concentrate. But in general, I believe that teamwork gives better results, and that's why I prefer it."
+},
+{
+"lv": 1,
+"q": "Is it better to shop online or to shop in stores? Give reasons and examples to support your opinion.",
+"model": "In my opinion, it is better to shop in stores, at least for most things. The first reason is that you can see and touch the product before you buy it. This is very important for clothes and shoes, because the size and the color are often different on a screen. The second reason is that you can ask for advice. A good salesperson knows the products and can help you choose. For example, last month I bought a jacket online, but it was too small, so I had to send it back and wait two weeks. In a store, I would have tried it on in two minutes. Online shopping is useful when you are busy, but overall I think that stores are the better choice."
+},
+{
+"lv": 1,
+"q": "Do you think employees should take their lunch break away from their desks? Why or why not?",
+"model": "Yes, I really think employees should take their lunch break away from their desks. First, it is better for their health. If you sit in front of a computer all day, your eyes and your back get tired, so you need to stand up and move a little. Second, a real break helps you work better in the afternoon. When you come back, your mind is fresh and you make fewer mistakes. For example, I used to eat a sandwich at my desk while reading emails, and I always felt tired at three o'clock. Now I go out for thirty minutes with a colleague, and I have much more energy. So, in my view, leaving your desk at lunchtime is good for both the employee and the company."
+},
+{
+"lv": 1,
+"q": "Should children start learning a foreign language at a very young age? Give reasons for your opinion.",
+"model": "Yes, I believe children should start learning a foreign language as early as possible. To begin with, young children learn very quickly. They can repeat new sounds easily, so their pronunciation is usually much better than an adult's. In addition, they are not afraid of making mistakes. They just play, sing, and speak, and this is the best way to learn. For instance, my niece started English at the age of five, with songs and games. Today she is only ten, but she can already have a simple conversation, and her accent is excellent. I started at twelve, and it was much harder for me. For these reasons, I think that an early start is a real advantage, and schools should offer it to every child."
+},
+{
+"lv": 1,
+"q": "For a short trip, do you prefer to travel by train or by plane? Explain why.",
+"model": "For a short trip, I definitely prefer to travel by train. The first reason is that it saves time. Train stations are usually in the city center, and you don't have to arrive two hours early or wait for your luggage. So even if the plane is faster in the air, the whole trip is often longer. The second reason is comfort. On a train, I have more space, and I can walk around, work on my laptop, or just look out of the window. For example, when I travel from Paris to London, I always take the train. It takes just over two hours from center to center, and I arrive relaxed. That's why, for short distances, I think the train is the best choice."
+},
+{
+"lv": 1,
+"q": "Is it a good idea for students to have a part-time job while they are studying? Why or why not?",
+"model": "I think it is a good idea for students to have a part-time job, as long as they do not work too many hours. First of all, a job teaches things that you cannot learn in a classroom. Students learn to arrive on time, to work with others, and to speak to customers. Secondly, they earn their own money, so they understand its value and they depend less on their parents. For example, a friend of mine worked in a restaurant on weekends when he was a student. He told me that it made him more confident and better organized. Of course, studies must come first. But a few hours of work every week is, in my opinion, excellent preparation for a future career."
+},
+{
+"lv": 1,
+"q": "At work, do you prefer to communicate by telephone or by email? Give reasons for your preference.",
+"model": "At work, I generally prefer to communicate by telephone. My first reason is speed. With one short call, I can ask a question and get an answer immediately, while an email can stay unread for hours. My second reason is that a phone call is more personal. I can hear the other person's voice, so I understand quickly if they are happy, worried, or confused. This helps to avoid problems. For example, last week I needed some information from a supplier. I sent two emails and waited for three days without a reply. Then I called, and the problem was solved in five minutes. Naturally, email is useful when I need a written record. But for most everyday questions, I find that the telephone works much better."
+},
+{
+"lv": 1,
+"q": "Do you think it is important to have friends at work? Why or why not?",
+"model": "Yes, in my view, it is very important to have friends at work. First, we spend a lot of time at the office, often more than at home. If you like the people around you, you are happy to go to work in the morning. Second, friends help each other. When you have too much work or a difficult problem, a friend will give you a hand or some good advice. For example, when I started my first job, I did not know anyone. Then I became friends with a colleague in my department, and she explained everything to me. After that, I felt much more comfortable. So I believe that friendship at work makes people both happier and better at their jobs."
+},
+{
+"lv": 1,
+"q": "Would you rather live in a big city or in a small town? Give reasons for your choice.",
+"model": "I would rather live in a small town than in a big city. The most important reason for me is the quality of life. A small town is quiet, the air is cleaner, and you do not waste an hour in traffic every day. Another reason is the cost. Houses and apartments are much cheaper, so a family can have more space and even a garden. For instance, my sister moved from the capital to a small town three years ago. She now has a house instead of a tiny apartment, and she walks to work in ten minutes. It is true that big cities have more jobs, shops, and museums. However, for everyday life, I think a small town is more pleasant and less stressful."
+},
+{
+"lv": 1,
+"q": "Is it better to start work early in the morning or later in the day? Explain your opinion.",
+"model": "I think it is better to start work early in the morning. One reason is that most people have more energy in the morning. The mind is fresh after a night of sleep, so it is the best time for difficult tasks. Another reason is that the office is calm. Before nine o'clock, there are few phone calls and no meetings, so you can really concentrate. For example, I usually arrive at seven thirty. In the first hour, I often finish a report that would take me two hours in the afternoon. And because I start early, I can leave early and enjoy my evening with my family. So, for me, an early start means better work and also a better balance in life."
+},
+{
+"lv": 2,
+"q": "Some companies require their employees to wear a uniform. Do you think this is a good idea? Why or why not?",
+"model": "I think that uniforms are a good idea, especially for employees who meet customers. First of all, a uniform makes staff easy to recognize. When you walk into a hotel or a large store, you immediately know who can help you, which improves the service. Secondly, a uniform creates a feeling of equality and team spirit. Nobody is judged on the price of their clothes, and everyone represents the company in the same way. For example, the employees at my bank all wear the same dark blue jacket. They look professional, and as a customer, I trust them more easily. Admittedly, some people feel that a uniform limits their freedom. Nevertheless, in jobs with a lot of public contact, I believe the advantages are clearly greater."
+},
+{
+"lv": 2,
+"q": "What is the best way to learn a new skill: taking a class with a teacher or learning by yourself online? Explain your opinion.",
+"model": "In my opinion, taking a class with a teacher is the best way to learn a new skill. The main reason is feedback. A teacher can watch what you do, correct your mistakes immediately, and answer your questions. When you learn alone, you may repeat the same error for months without noticing. The second reason is motivation. With a fixed time every week and other students around you, it is much harder to give up. For example, I tried to learn the guitar with online videos, and I stopped after three weeks. Later, I joined a class, and within six months I could play ten songs. Online resources are excellent for practice between lessons. But to make real progress, I am convinced that nothing replaces a good teacher."
+},
+{
+"lv": 2,
+"q": "Do you think companies should let employees choose their own working hours? Why or why not?",
+"model": "Yes, I believe companies should let employees choose their own working hours whenever the job allows it. First, people do not all work well at the same time of day. Some are full of energy at seven in the morning, whereas others do their best work late in the afternoon. Flexible hours let everyone work when they are most productive. Second, flexibility makes family life easier. Parents can take their children to school, and nobody has to take a day off to see the doctor. For example, my company introduced flexible hours two years ago. Since then, people have been less stressed, and fewer employees have left. Of course, the team must still share some common hours for meetings. But overall, it is a change that benefits everybody."
+},
+{
+"lv": 2,
+"q": "Which quality is the most important for a customer service employee: patience, product knowledge, or friendliness? Choose one and explain why.",
+"model": "For me, the most important quality for a customer service employee is patience. First, customers who call a service desk are often upset or confused. An employee who stays calm and listens until the end can understand the real problem, while an impatient one will make the customer even angrier. Second, the other qualities can be learned more easily. A company can teach product knowledge in a few weeks of training, but it is very difficult to teach someone to be patient. For example, I once called my internet provider three times in one day. The agent explained everything slowly, without ever sounding annoyed, and I stayed with that company because of her. So, although friendliness and knowledge matter, I think patience is what customers remember most."
+},
+{
+"lv": 2,
+"q": "Should employees be allowed to use their personal phones during working hours? Give reasons for your opinion.",
+"model": "I think employees should be allowed to use their personal phones at work, but within reasonable limits. On the one hand, adults have responsibilities outside the office. A parent needs to be reachable if the school calls, for instance, and a quick message takes only a few seconds. If a company forbids phones completely, employees feel that they are not trusted. On the other hand, phones are a real distraction. Someone who checks social media every ten minutes cannot concentrate, and the quality of the work suffers. In my last team, we had a simple rule: phones on silent, and no phones in meetings. It worked very well, and nobody complained. So, in short, I am in favor of freedom with clear rules rather than a total ban."
+},
+{
+"lv": 2,
+"q": "When visiting a foreign country, is it better to join a guided tour or to travel on your own? Explain your opinion.",
+"model": "When I visit a foreign country, I think it is better to travel on my own. The first reason is freedom. Without a group, I can stay two hours in a museum that I love, or leave after ten minutes if I am bored. I do not have to follow a schedule made for forty people. The second reason is that I meet local people more easily. When you are alone, you have to ask for directions, order food, and talk to people, and those are often the best memories. For example, in Portugal, a shop owner recommended a small family restaurant that was not in any guidebook. It was the best meal of my trip. A guided tour is certainly easier, but independent travel is, in my view, much richer."
+},
+{
+"lv": 2,
+"q": "For studying, do you think printed books are better than electronic books? Why or why not?",
+"model": "Yes, for studying, I think printed books are better than electronic ones. To start with, it is easier to concentrate on paper. A tablet or a phone is full of distractions, such as messages and notifications, whereas a book does only one thing. Furthermore, I remember information better when I can write notes in the margin and turn back quickly to an earlier page. For example, when I prepared for an important exam two years ago, I first tried to study on my tablet. After a week, I realized that I was remembering very little, so I printed the documents, and my results improved. Electronic books are lighter and cheaper, which is useful when travelling. But for serious study, I still believe that paper is more effective."
+},
+{
+"lv": 2,
+"q": "Do you think companies should organize social events, such as dinners or outings, for their staff? Why or why not?",
+"model": "Yes, I think companies should organize social events for their staff from time to time. First of all, these events help colleagues to know each other better. In the office, people from different departments rarely talk, but during a dinner or an outing, they discover that they have things in common. As a result, they cooperate more easily afterwards. In addition, an event is a simple way for the company to say thank you, which is good for motivation. For example, my department organizes a barbecue every summer. After the last one, I started working with a colleague from finance whom I had never spoken to before. However, I believe these events should never be compulsory, because some people have family duties. With that condition, they are an excellent idea."
+},
+{
+"lv": 2,
+"q": "In many places, shops are now open on Sundays. Do you think this is a good thing? Give reasons for your opinion.",
+"model": "On the whole, I think that opening shops on Sundays is a good thing. The first reason is convenience. Many people work from Monday to Friday, and sometimes on Saturday, so Sunday is the only day when they can shop without hurrying. The second reason is economic. Sunday opening creates extra jobs, especially for students who need to earn some money and are free on weekends. For example, my younger cousin works every Sunday in a garden center, and this job pays for part of his studies. Nevertheless, I understand that some employees would rather stay with their families. For this reason, I think Sunday work should be a choice and should be paid at a higher rate. Under those conditions, everyone benefits."
+},
+{
+"lv": 2,
+"q": "Which is more important when choosing a job: a high salary or work that you enjoy? Explain your choice.",
+"model": "When choosing a job, I believe that enjoying the work is more important than a high salary. First, we spend about a third of our lives at work. If you dislike what you do, even a lot of money will not make those hours pleasant, and the stress can affect your health and your family. Second, people who enjoy their work usually do it better. They are more motivated, they learn faster, and in the end they are often promoted anyway. For instance, a friend of mine left a well-paid position in a bank to become a teacher. He earns less now, but he told me he has never been happier. Of course, the salary must be enough to live comfortably. Beyond that, however, I think interest matters more."
+},
+{
+"lv": 3,
+"q": "When a management position becomes available, is it better to promote someone from inside the company or to hire someone from outside? Explain your opinion.",
+"model": "In most cases, I think it is better to promote someone from inside the company. The first reason is knowledge. An internal candidate already understands the products, the customers, and the culture, so they can be effective from the first day, whereas an outsider needs several months to adapt. The second reason is motivation. When employees see that good work leads to promotion, they are encouraged to stay and to give their best. For example, in my previous organization, a manager was recruited from outside twice in a row. Both times, several experienced team members felt ignored, and two of them resigned. That said, an external hire can be useful when a company needs completely new ideas. As a general rule, though, I would look inside first."
+},
+{
+"lv": 3,
+"q": "Do you agree or disagree with the following statement? Technology has improved the way people communicate with each other. Give reasons and examples.",
+"model": "I mostly agree with this statement, although with one reservation. Technology has clearly made communication faster and cheaper. Thanks to video calls and messaging, I can speak with a colleague on another continent as easily as with someone next door, which was unthinkable thirty years ago. It has also helped families stay close. For example, my parents see their grandchildren on a video call every Sunday, even though they live eight hundred kilometers away. However, quantity is not the same as quality. We exchange more messages than ever, but they are often short and superficial, and they are easily misunderstood. So, in my opinion, technology has improved our ability to stay in contact, but it is still up to us to make that contact meaningful."
+},
+{
+"lv": 3,
+"q": "Should companies pay for training courses that their employees want to take, even if the courses are not directly related to their current jobs? Why or why not?",
+"model": "Yes, I think companies should pay for such courses, within a reasonable budget. Firstly, skills that seem unrelated today may become valuable tomorrow. An accountant who studies a foreign language or data analysis may later help the company enter a new market or modernize its methods. Secondly, it is a powerful way of keeping talented people. Employees who feel that their employer invests in their development are far less likely to leave. For instance, my company financed a public speaking course for an engineer in my team. It had nothing to do with his job at the time, yet a year later he was presenting our projects to clients. Obviously, the budget cannot be unlimited. But as an investment in people, I believe it almost always pays off."
+},
+{
+"lv": 3,
+"q": "Some offices have open-plan spaces where everyone works in the same room, while others give employees private offices. Which do you think is better, and why?",
+"model": "Personally, I think private offices, or at least small shared ones, are better than large open-plan spaces. My main argument is concentration. In an open space, there are constant phone calls and conversations, so it is extremely difficult to focus on a complex task. Each interruption costs several minutes before you can get back to what you were doing. My second argument concerns confidentiality. Managers often need to discuss sensitive subjects, such as salaries or performance, and that is impossible in front of twenty colleagues. For example, when my team moved to an open-plan floor, most of us started wearing headphones all day, which actually reduced communication. I recognize that open spaces are cheaper and encourage quick exchanges. Still, for quality work, I would choose private offices."
+},
+{
+"lv": 3,
+"q": "Do you think university students should be required to complete an internship before they graduate? Give reasons for your opinion.",
+"model": "Yes, I strongly believe that an internship should be a requirement for every university student. To begin with, it connects theory with reality. Students finally see how the concepts they have studied are applied, and they often discover that real problems are far less tidy than in textbooks. Moreover, an internship helps them choose a career. Three months in a company is enough to know whether a profession really suits you, and it is much better to find out before graduating than after. For example, a cousin of mine studied law for four years. During her internship in a law firm, she realized she preferred negotiation to litigation, and she changed her specialization. Finally, it makes graduates more attractive to employers. For all these reasons, I think it should be compulsory."
+},
+{
+"lv": 3,
+"q": "Do you agree or disagree with the following statement? The customer is always right. Give reasons and examples to support your opinion.",
+"model": "I disagree with this statement, at least if we take it literally. First, customers are human, and they sometimes make mistakes. They may misread a contract, use a product incorrectly, or simply ask for something impossible. Pretending they are right does not help them. Second, the rule can be unfair to employees. If a customer is rude or aggressive, the company should protect its staff rather than blame them automatically. For example, I once saw a passenger shout at an airline agent because of bad weather. The supervisor supported her employee calmly but firmly, and I respected the company more for it. In my view, the customer always deserves to be listened to and treated with respect. But being respected and being right are two different things."
+},
+{
+"lv": 3,
+"q": "Would you prefer to work for a large company or a small company? Explain your preference with reasons and examples.",
+"model": "If I had the choice, I would prefer to work for a small company. The first reason is variety. In a small structure, each person has to handle several kinds of tasks, so you learn quickly and never get bored. In a large company, by contrast, roles are often narrow and very specialized. The second reason is visibility. In a team of twenty people, your ideas reach the director directly, and your results are noticed immediately. For instance, a friend of mine joined a start-up with fifteen employees. Within two years, she was responsible for marketing, which would have taken ten years in a big group. Large companies certainly offer more security and better benefits. However, in terms of responsibility and learning, I find small companies far more stimulating."
+},
+{
+"lv": 3,
+"q": "Do you think online meetings are as effective as face-to-face meetings? Why or why not?",
+"model": "In my opinion, online meetings are effective for some purposes, but they are not equal to face-to-face meetings. For sharing information or giving a short update, they are excellent. Nobody has to travel, and people in different cities can meet within minutes, which saves a great deal of time and money. However, for difficult subjects, such as a negotiation or a conflict, meeting in person works much better. On a screen, it is hard to read body language, and people hesitate to interrupt, so the discussion stays superficial. For example, my team spent three video calls trying to agree on a budget. We finally met in one room and settled the matter in an hour. So I would say: online for routine topics, and face to face for everything sensitive."
+},
+{
+"lv": 3,
+"q": "Is it important for managers to have done the same jobs as the people they manage? Give reasons for your opinion.",
+"model": "I think it is a real advantage, even if it is not absolutely necessary. First, a manager who has done the job understands its difficulties. He or she knows how long a task really takes and what can go wrong, so the objectives are realistic. Second, it gives the manager credibility. Employees accept decisions more easily from someone who has been in their position and proved their competence. For example, the best supervisor I have known started as a technician in the same workshop. When he asked for extra effort, nobody argued, because everyone knew he had done it himself. On the other hand, in very large organizations, a manager cannot have practiced every profession. In that case, what matters is the willingness to listen and to learn from the team."
+},
+{
+"lv": 3,
+"q": "Now that video conferencing is widely available, do you think business travel is still necessary? Why or why not?",
+"model": "Yes, I think business travel is still necessary, although certainly less often than in the past. The main reason is trust. It is very difficult to build a strong relationship with a client or a partner you have never met. Sharing a meal or visiting someone's factory creates a connection that a screen cannot. The second reason is that you learn more on site. When you are physically present, you notice details, you meet people by chance, and you understand the local context. For instance, a colleague of mine signed a major contract only after flying to meet the customer, following months of unsuccessful video calls. Of course, travelling for a routine one-hour meeting no longer makes sense. But for important relationships, I am convinced it remains essential."
+},
+{
+"lv": 4,
+"q": "Some companies are experimenting with a four-day working week with no reduction in pay. Do you think this is a good idea? Explain why or why not.",
+"model": "I think the four-day week is a promising idea, provided it is introduced carefully. Its first advantage is productivity. When time is limited, people tend to eliminate useless meetings and concentrate on what really matters, so the same work can often be done in fewer hours. Its second advantage is well-being. An extra day of rest reduces fatigue and absenteeism, and it makes the company far more attractive to candidates. For example, a consulting firm I know tested this system for six months. Their results remained stable, while the number of sick days fell sharply. However, I doubt it suits every sector. In hospitals or shops, where someone must always be present, it would require additional staff. So I would support it wherever the nature of the work genuinely allows it."
+},
+{
+"lv": 4,
+"q": "Some people believe that young professionals should change jobs frequently to advance their careers, while others think they should stay with one employer for a long time. Which view do you support, and why?",
+"model": "I tend to support the first view, within reason. Changing jobs every few years exposes young professionals to different methods, cultures, and managers, and that variety accelerates learning in a way that a single employer rarely can. It is also, frankly, the most efficient way to obtain greater responsibilities and a better salary early on. A friend of mine, for instance, worked for three companies in eight years. Each move brought a broader role, and she now leads a department, whereas former classmates who stayed put are still waiting for promotion. Nevertheless, there is a limit. Someone who leaves every twelve months never sees the long-term consequences of their decisions and may appear unreliable. To my mind, three to five years in each position is the right balance between loyalty and ambition."
+},
+{
+"lv": 4,
+"q": "Many companies now use automated systems, such as chatbots, instead of human employees to answer customers' questions. What are the advantages and disadvantages of this, and what is your opinion?",
+"model": "Automated systems have obvious strengths, but in my opinion they should support human agents rather than replace them. On the positive side, a chatbot is available around the clock and answers simple questions instantly. Customers no longer wait twenty minutes on the phone merely to check a delivery date, and companies reduce their costs. On the negative side, these systems handle unusual or emotional situations badly. When a problem does not fit the script, the customer goes round in circles and becomes frustrated. I experienced this recently when my luggage was lost. The chatbot kept offering irrelevant links, and only a human agent eventually understood my situation and solved it in five minutes. Therefore, I believe the best approach is a combination: automation for routine requests, with quick and easy access to a real person."
+},
+{
+"lv": 4,
+"q": "Is it better to reward employees with individual bonuses based on personal performance, or with team bonuses based on group results? Explain your opinion.",
+"model": "On balance, I believe team bonuses are the better option. First, most results today are collective. A sale, for example, depends not only on the salesperson but also on the people who designed, produced, and delivered the product, so rewarding one individual is often unfair. Second, individual bonuses can damage cooperation. If colleagues are competing for the same reward, they have little reason to share information or help one another. I witnessed this in a sales department where individual targets had been introduced. Within months, people were hiding their contacts from each other, and overall results actually declined. Admittedly, team bonuses have a weakness, since a less committed member benefits from others' efforts. However, a good manager can address that separately. Overall, rewarding the group encourages exactly the behavior that organizations need."
+},
+{
+"lv": 4,
+"q": "Should schools focus more on practical skills that prepare students for jobs, or on general academic knowledge? Give your opinion with reasons and examples.",
+"model": "I would argue that schools should give priority to general academic knowledge, while leaving some room for practical skills. The first reason is that the job market changes too quickly. A technical skill that is in demand today may be obsolete in ten years, whereas the ability to reason, write clearly, and learn independently remains valuable for a lifetime. The second reason is that school also prepares citizens, not only workers. History, literature, and science help young people understand the world and think critically. For instance, I studied sociology, which had no direct link to my profession. Yet it taught me to analyze how groups behave, and I use that every day as a team leader. Practical training matters, of course, but companies and internships are better placed to provide it."
+},
+{
+"lv": 4,
+"q": "Do you agree or disagree with the following statement? A good manager should keep a certain professional distance from employees rather than becoming their friend. Explain your position.",
+"model": "I agree with this statement, although distance should never mean coldness. The first reason is fairness. A manager has to evaluate performance, distribute tasks, and occasionally deliver bad news. If he or she is a close friend of some team members, the others will inevitably suspect favoritism, even when decisions are objective. The second reason is authority. It is far more difficult to correct a friend's mistakes or to refuse a request without damaging the relationship. I saw this happen to a colleague who was promoted to lead her former teammates. She continued behaving as one of the group, and when she eventually had to criticize someone's work, the team reacted very badly. In my view, the ideal manager is approachable, attentive, and warm, yet remains clearly in the position of a leader."
+},
+{
+"lv": 4,
+"q": "Some employers look at job candidates' social media profiles before deciding whether to hire them. Do you think this practice is acceptable? Why or why not?",
+"model": "I consider this practice acceptable only within strict limits. On the one hand, it is understandable. Whatever a person publishes openly is, by definition, public, and an employer has a legitimate interest in knowing whether a future representative of the company behaves responsibly. A candidate who insults others online might well do the same with clients. On the other hand, there is a serious risk of discrimination. Profiles reveal opinions, religion, family situations, and other details that should play no part in recruitment. Besides, a photograph from a party ten years ago says little about someone's professional abilities. A recruiter I know admitted rejecting an applicant because of his political comments, which strikes me as unjust. So, in my opinion, employers should restrict themselves to professional networks and judge candidates on their skills."
+},
+{
+"lv": 4,
+"q": "Does tourism do more good than harm to the communities that receive large numbers of visitors? Give your opinion with reasons and examples.",
+"model": "In my view, tourism does more good than harm, provided that it is properly managed. Economically, it is a vital source of income. Hotels, restaurants, guides, and craftspeople all depend on visitors, and in many rural or island regions, there are few alternative employers. Tourism also helps to preserve heritage, since the money it generates pays for restoring monuments that might otherwise fall into ruin. That being said, excessive numbers cause real damage. In some historic cities, rents have risen so sharply that local families can no longer afford to live in the center, and daily life has become unbearable in summer. A village I know in the mountains found a sensible solution by limiting parking and promoting visits outside the high season. Managed like that, tourism remains a benefit rather than a burden."
+},
+{
+"lv": 4,
+"q": "In some organizations, employees are evaluated not only by their managers but also by their colleagues. Do you think this is a good system? Why or why not?",
+"model": "I think evaluation by colleagues is a valuable addition, as long as it does not replace the manager's judgment. Its main benefit is that it offers a more complete picture. A manager sees only part of an employee's work, whereas colleagues observe every day who cooperates, who shares information, and who can be relied upon under pressure. Furthermore, knowing that peers will give feedback encourages people to behave as genuine team players, not merely to impress their superior. In an organization where I worked, this system revealed that a discreet team member was in fact the person everybody turned to for help, and she was promoted. The danger, however, is that personal friendships or rivalries distort the results. For that reason, comments should be anonymous and based on precise criteria."
+},
+{
+"lv": 4,
+"q": "Do you agree or disagree with the following statement? Making mistakes is an essential part of learning a job. Support your opinion with reasons and examples.",
+"model": "I completely agree with this statement. Firstly, a mistake teaches a lesson that no manual can. You may read a procedure ten times, but once you have experienced the consequences of ignoring it, you never forget it again. Secondly, people who are afraid of making errors stop taking initiative. They wait for instructions, avoid responsibility, and consequently make very little progress. Early in my career, I organized an exercise and underestimated the time needed for transport. Everything started two hours late. It was embarrassing, yet since that day I have systematically built a margin into every plan. Naturally, this assumes that the organization tolerates honest errors and that the same one is not repeated. In fields where safety is at stake, mistakes should be made in training, which is precisely what simulations are for."
+},
+{
+"lv": 5,
+"q": "As automation and artificial intelligence replace certain jobs, do you think companies have a responsibility to retrain the workers affected, or is that the role of governments and individuals? Explain your view.",
+"model": "I believe the responsibility is shared, but that companies should bear a significant part of it. After all, it is the company that decides to automate and that reaps the financial benefits, so it seems only fair that a portion of those gains should be reinvested in the people affected. There is also a practical argument: employers know better than any ministry which skills they will need tomorrow, and experienced employees already understand the business. A logistics firm I read about retrained its warehouse staff to maintain the very robots that had replaced them, which proved cheaper than recruiting technicians externally. Nonetheless, small businesses cannot afford this alone, and that is where public funding becomes indispensable. As for individuals, they must accept that learning no longer ends with their first diploma."
+},
+{
+"lv": 5,
+"q": "Do you agree or disagree with the following statement? Success in a career depends more on who you know than on what you know. Give reasons and examples.",
+"model": "I only partly agree with this statement. It would be naive to deny the importance of relationships. Many positions are never advertised, and a recommendation from a trusted colleague frequently opens a door that an excellent résumé cannot. In that sense, a network determines which opportunities you even hear about. However, connections merely get you into the room; what keeps you there is competence. Someone who has been appointed thanks to a contact but cannot deliver results is quickly exposed, and the person who recommended them loses credibility as well. I obtained one of my own positions through a former superior, yet he suggested my name precisely because he had seen my work. So, rather than opposing the two, I would say that a reputation built on what you know creates the network that matters."
+},
+{
+"lv": 5,
+"q": "Some people argue that companies should make all employees' salaries public within the organization. What is your opinion on salary transparency?",
+"model": "I am in favor of considerable transparency, though not necessarily of publishing every individual's salary. The strongest argument for openness is fairness. When pay is secret, unjustified gaps, notably between men and women doing identical work, can persist for years without anyone noticing. Transparency also obliges managers to justify their decisions with objective criteria, which strengthens trust. That said, revealing each person's exact figure may create jealousy and tension, because colleagues rarely have all the information needed to judge someone else's contribution. A reasonable compromise, which a company in my sector has adopted, is to publish salary ranges for every position and the rules for moving within them. Employees there know what they can expect and why, without their personal situation being displayed. To my mind, that achieves fairness while preserving a degree of privacy."
+},
+{
+"lv": 5,
+"q": "When facing an important decision, is it better for a leader to decide quickly and alone, or to take the time to build agreement within the team? Explain your opinion.",
+"model": "To my mind, it depends on the situation, but the default should be consultation followed by a clear personal decision. Building agreement has two major benefits. It improves the decision itself, since team members often possess information the leader lacks, and it makes implementation far smoother, because people defend a choice they have helped to shape. Nevertheless, seeking consensus at any price is dangerous. It can produce a weak compromise that satisfies nobody, and in a crisis there is simply no time. During an operational deployment, I once had fifteen minutes to reorganize a mission after a vehicle breakdown. I asked my two deputies for their views, then decided, and nobody questioned it. That, I think, is the right model: listen as widely as time permits, but never let the group dilute the leader's responsibility."
+},
+{
+"lv": 5,
+"q": "Is a university degree still the best preparation for a successful career, or are there now better alternatives? Give your opinion with reasons and examples.",
+"model": "I would say that a degree remains the safest preparation, but it is no longer the only credible one. University still offers something difficult to obtain elsewhere: several years devoted to structured thinking, demanding reading, and contact with people from other disciplines. For professions such as medicine, law, or engineering, there is obviously no substitute. Yet in fields that evolve rapidly, alternatives have become entirely legitimate. Apprenticeships, intensive technical courses, and online certifications allow motivated people to acquire marketable skills faster and at a fraction of the cost. A former colleague's son, for instance, became a software developer through an eighteen-month work-study programme and was hired before his friends had even graduated. Ultimately, what employers reward is the capacity to keep learning, and a diploma is merely one way of demonstrating it."
+},
+{
+"lv": 5,
+"q": "Some countries have introduced laws giving employees the right to ignore work messages outside working hours. Do you think such laws are necessary? Why or why not?",
+"model": "I think such laws are useful as a signal, although they cannot solve the problem by themselves. They are useful because technology has blurred the boundary between professional and private life. Without a formal rule, many employees feel obliged to reply at eleven at night simply because their manager wrote to them, and over time that permanent availability leads to exhaustion. A law legitimizes saying no. However, legislation is a blunt instrument. Some professions, such as emergency services or international business across time zones, genuinely require flexibility, and a rigid ban would be unworkable there. What really makes the difference is the example set from the top. In a department I know, the director simply schedules his evening emails for delivery the next morning, and the whole team has followed. Culture, in the end, matters more than regulation."
+},
+{
+"lv": 5,
+"q": "Do online customer reviews lead businesses to offer better products and services? Explain your opinion with reasons and examples.",
+"model": "On the whole, I believe they do, despite their imperfections. Reviews have shifted power towards the consumer. A restaurant or hotel that neglects quality is now punished publicly within days, which gives every business a permanent incentive to improve. They also supply managers with free, detailed feedback that used to require expensive surveys. A small guesthouse where I stay regularly renovated its bathrooms precisely because several guests had mentioned them online, and its ratings rose accordingly. Nevertheless, the system has two weaknesses. Some reviews are fabricated, whether by competitors or by the business itself, and dissatisfied customers tend to write more readily than satisfied ones, which distorts the picture. Consequently, reviews should be read critically and in large numbers. Used that way, they remain one of the most effective quality controls ever invented."
+},
+{
+"lv": 5,
+"q": "In today's job market, is it more valuable to be a specialist with deep expertise in one field or a generalist with broad knowledge of many? Explain your view.",
+"model": "In my view, the most valuable profile combines the two, but if I had to choose, I would favor the generalist. Specialists are indispensable, of course; nobody wants a surgeon or a cybersecurity engineer with merely superficial knowledge. The difficulty is that deep expertise can lose its value overnight when a technology changes. Generalists, by contrast, adapt. Because they understand several domains, they can connect people who do not speak the same professional language, and that ability is exactly what complex projects require. In a multinational staff where I served, the most influential officers were not the greatest experts but those capable of translating technical constraints into clear options for decision-makers. Ideally, one should master a single discipline thoroughly and remain curious about all the others. Breadth without depth is shallow, yet depth without breadth is fragile."
+},
+{
+"lv": 5,
+"q": "Should governments invest more in public transportation than in building and improving roads? Give your opinion with reasons and examples.",
+"model": "In urban areas, I am convinced that public transportation deserves priority. Experience shows that building wider roads rarely reduces congestion for long, since additional capacity simply attracts additional cars. A tram or metro line, on the other hand, moves thousands of passengers per hour while occupying a fraction of the space, and it does so with far lower emissions. There is a social dimension too: reliable public transport gives access to employment to people who cannot afford a vehicle. The city of Bordeaux, for example, was transformed after its tramway opened; the center became quieter, cleaner, and commercially more attractive. Nevertheless, I would not apply the same reasoning everywhere. In sparsely populated rural regions, buses run almost empty, and well-maintained roads remain a lifeline. So the wisest policy is to invest according to density rather than ideology."
+},
+{
+"lv": 5,
+"q": "Organizations increasingly measure employee performance with data and numerical indicators. Does this constant measurement improve the quality of work? Explain your opinion.",
+"model": "I would argue that measurement improves work only up to a certain point, beyond which it becomes counterproductive. Indicators are undeniably useful. They replace vague impressions with facts, reveal problems early, and allow teams to see whether their efforts are producing results. The trouble begins when the indicator becomes the objective. People naturally optimize what is counted, sometimes at the expense of what actually matters. A call center that judges agents on the number of calls handled per hour, for instance, will obtain short conversations, not satisfied customers. Moreover, many essential contributions, such as mentoring a newcomer or preventing a conflict, leave no trace in a spreadsheet. Therefore, I believe data should inform a manager's judgment without ever replacing it. A few well-chosen indicators, discussed openly with the team, are worth more than a hundred automatic ones."
+}
+]
